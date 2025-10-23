@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asistente Dental</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="flex items-center justify-center">
+  <div class="max-w-lg w-full bg-white shadow-2xl rounded-2xl p-8 m-6 fade-in">
+    <div class="flex items-center justify-center mb-6">
+      <i data-lucide="bot" class="text-blue-500 w-8 h-8 mr-2"></i>
+      <h1 class="text-3xl font-bold text-blue-600">Asistente Dental</h1>
+    </div>
+
+    <p class="text-gray-600 text-center mb-6">
+      Responde unas preguntas y obtén la mejor recomendación de material dental 🦷
+    </p>
+
+    <div id="chat" class="flex flex-col space-y-3 mb-6 overflow-y-auto max-h-96"></div>
+
+    <div class="flex justify-between items-center">
+      <input id="userInput" type="text" placeholder="Escribe tu respuesta..."
+        class="border rounded-lg p-2 flex-1 mr-2 focus:ring-2 focus:ring-blue-400 focus:outline-none">
+      <button id="nextBtn" class="bg-blue-500 hover:bg-blue-600 text-white px-5 py-2 rounded-lg shadow">Enviar</button>
+    </div>
+
+    <p class="text-xs text-gray-400 text-center mt-6">
+      Desarrollado por <span class="font-semibold">Jorge Cruel</span> – Asistente Dental 1.6
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
